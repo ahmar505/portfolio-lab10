@@ -1,0 +1,10 @@
+[
+  { "id": 1, "icon": "code", "title": "HTML & CSS", "category": "Frontend", "level": "Intermediate", "text": "Structuring pages and styling responsive layouts." },
+  { "id": 2, "icon": "braces", "title": "JavaScript", "category": "Language", "level": "Intermediate", "text": "Adding logic and interactivity with modern JavaScript." },
+  { "id": 3, "icon": "blocks", "title": "React JS", "category": "Library", "level": "Beginner", "text": "Building interfaces from reusable components and props." },
+  { "id": 4, "icon": "palette", "title": "Tailwind CSS", "category": "Styling", "level": "Beginner", "text": "Designing quickly with utility classes." },
+  { "id": 5, "icon": "git", "title": "Git & GitHub", "category": "Tools", "level": "Beginner", "text": "Tracking changes and pushing code to GitHub." },
+  { "id": 6, "icon": "phone", "title": "Responsive Design", "category": "Frontend", "level": "Intermediate", "text": "Making pages work on mobile, tablet and desktop." },
+  { "id": 7, "icon": "zap", "title": "Vite", "category": "Tools", "level": "Beginner", "text": "Running and building React projects quickly." },
+  { "id": 8, "icon": "database", "title": "JSON & Fetch API", "category": "Data", "level": "Beginner", "text": "Loading data with fetch and async/await." }
+]
