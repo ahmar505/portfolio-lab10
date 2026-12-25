@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Theme: plum and orange on cream */
+@theme {
+  --color-slate-100: #fff7ed;
+  --color-slate-200: #f3e2d3;
+  --color-slate-300: #e5cdd9;
+  --color-slate-500: #86657a;
+  --color-slate-600: #6b4a60;
+  --color-slate-900: #3b0a2e;
+
+  --color-teal-50: #fff1e6;
+  --color-teal-300: #fdba74;
+  --color-teal-400: #fb923c;
+  --color-teal-500: #f97316;
+  --color-teal-600: #c2410c;
+  --color-teal-700: #9a3412;
+  --color-teal-800: #9d174d;
+
+  --color-indigo-600: #db2777;
+  --color-indigo-700: #be185d;
+}
+
+html { scroll-behavior: smooth; }
